@@ -18,6 +18,7 @@ FG, MUTED, DIM = "#ebdbb2", "#a89984", "#3c3836"
 YELLOW, ORANGE, GREEN, AQUA, BLUE, PURPLE, RED = (
     "#fabd2f", "#fe8019", "#b8bb26", "#8ec07c", "#83a598", "#d3869b", "#fb4934")
 LANG_COLORS = [ORANGE, YELLOW, BLUE, AQUA, GREEN, PURPLE, RED]
+HIDDEN_LANGS = {"Java"}  # languages left off the langs card
 FONT = "'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace"
 OUT = os.environ.get("OUT_DIR") or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets")
 
@@ -62,7 +63,10 @@ def fetch(login, token):
     langs = {}
     for repo in u["repositories"]["nodes"]:
         for e in repo["languages"]["edges"]:
-            langs[e["node"]["name"]] = langs.get(e["node"]["name"], 0) + e["size"]
+            name = e["node"]["name"]
+            if name in HIDDEN_LANGS:
+                continue
+            langs[name] = langs.get(name, 0) + e["size"]
     return {
         "stars": sum(r["stargazerCount"] for r in u["repositories"]["nodes"]),
         "commits": cc["totalCommitContributions"],
@@ -81,7 +85,7 @@ def sample():
     counts = [0, 3, 5, 2, 0, 8, 6, 1, 0, 4, 9, 7, 2, 0, 5, 11, 6, 3, 0, 2, 7, 10, 4, 1, 0, 6, 12, 8, 5, 9]
     days = [((today - dt.timedelta(days=29 - i)).isoformat(), c) for i, c in enumerate(counts)]
     return {"stars": 32, "commits": 412, "prs": 18, "issues": 6, "contributed": 4, "repos": 1,
-            "year_total": 640, "langs": {"Java": 61000, "HTML": 21000, "JavaScript": 12000, "CSS": 6000},
+            "year_total": 640, "langs": {"C": 61000, "HTML": 21000, "JavaScript": 12000, "CSS": 6000},
             "days": days}
 
 

@@ -10,8 +10,8 @@
   <rect x="14" y="1" width="70" height="16" fill="#282828"/>
   <text x="20" y="13" class="h">0: stack</text>
   <g class="t">
-    <text x="20" y="48"><tspan class="k">lang     </tspan>C · C++ · Java · Python</text>
-    <text x="20" y="74"><tspan class="k">backend  </tspan>Spring Boot · FastAPI · PostgreSQL · Firebase</text>
+    <text x="20" y="48"><tspan class="k">lang     </tspan>C · C++ · Python</text>
+    <text x="20" y="74"><tspan class="k">backend  </tspan>FastAPI · PostgreSQL · Firebase</text>
     <text x="20" y="100"><tspan class="k">tools    </tspan>Linux · Git · GitHub Actions</text>
     <text x="20" y="126"><tspan class="k">learning </tspan>OS internals · concurrency · DDIA</text>
   </g>

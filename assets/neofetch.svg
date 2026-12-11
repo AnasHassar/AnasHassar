@@ -25,7 +25,7 @@
     <text y="100" class="f d1 dim">--------------</text>
     <text y="124" class="f d2"><tspan class="k">OS</tspan><tspan class="o">: </tspan>Computing Science, Simon Fraser U</text>
     <text y="148" class="f d3"><tspan class="k">Kernel</tspan><tspan class="o">: </tspan>systems · backend · distributed</text>
-    <text y="172" class="f d4"><tspan class="k">Shell</tspan><tspan class="o">: </tspan>C / C++ first, Java and Python too</text>
+    <text y="172" class="f d4"><tspan class="k">Shell</tspan><tspan class="o">: </tspan>C / C++ first, Python too</text>
     <text y="196" class="f d5"><tspan class="k">Uptime</tspan><tspan class="o">: </tspan>currently deep in OS internals</text>
     <text y="220" class="f d6"><tspan class="k">Building</tspan><tspan class="o">: </tspan>threaded MapReduce in C</text>
     <text y="244" class="f d7"><tspan class="k">Target</tspan><tspan class="o">: </tspan>low-latency systems</text>
