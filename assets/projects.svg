@@ -1,0 +1,15 @@
+<svg xml:space="preserve" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 96" width="860" height="96" role="img" aria-label="2: projects, see anashassar.tech">
+  <style>
+    .t{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:13px;fill:#ebdbb2;white-space:pre}
+    .h{font-family:'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono',monospace;font-size:12px;fill:#fabd2f;font-weight:700}
+    .k{fill:#fe8019;font-weight:700}.y{fill:#fabd2f;font-weight:700}.o{fill:#a89984}.b{fill:#83a598}.g{fill:#b8bb26}.a{fill:#8ec07c}
+    .p{fill:#1d2021;stroke:#504945}
+  </style>
+  <rect x="1" y="9" width="858" height="86" rx="4" class="p"/>
+  <rect x="14" y="1" width="110" height="16" fill="#282828"/>
+  <text x="20" y="13" class="h">2: ~/projects</text>
+  <g class="t">
+    <text x="20" y="46"><tspan class="g">anas@sfu</tspan><tspan class="o">:</tspan><tspan class="b">~</tspan><tspan class="o">$ </tspan>open ~/projects</text>
+    <text x="20" y="74"><tspan class="o">→ </tspan>all my projects live at <tspan class="y">anashassar.tech</tspan><tspan class="o">   (click to open)</tspan></text>
+  </g>
+</svg>

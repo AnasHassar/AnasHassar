@@ -5,7 +5,11 @@
 </p>
 
 <p align="center">
-  <img src="assets/panes.svg" width="100%" alt="tmux panes: stack, now, projects" />
+  <img src="assets/panes.svg" width="100%" alt="tmux panes: stack and focus" />
+</p>
+
+<p align="center">
+  <a href="https://anashassar.tech"><img src="assets/projects.svg" width="100%" alt="Projects: see anashassar.tech" /></a>
 </p>
 
 <p align="center">
