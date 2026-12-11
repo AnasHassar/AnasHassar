@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AnasHassar&show_icons=true&include_all_commits=true&count_private=true&border_radius=4&bg_color=1d2021&border_color=504945&title_color=fabd2f&text_color=ebdbb2&icon_color=fe8019&ring_color=b8bb26&custom_title=3%3A%20stats" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnasHassar&layout=compact&langs_count=6&border_radius=4&bg_color=1d2021&border_color=504945&title_color=fabd2f&text_color=ebdbb2&custom_title=4%3A%20langs" alt="Top languages" />
+  <img src="assets/stats.svg" width="49%" alt="GitHub stats" />
+  <img src="assets/langs.svg" width="49%" alt="Top languages" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AnasHassar&area=true&radius=4&bg_color=1d2021&color=ebdbb2&title_color=fabd2f&line=fabd2f&point=fe8019&area_color=fabd2f&custom_title=5%3A%20activity" alt="Contribution graph" />
+  <img src="assets/activity.svg" width="100%" alt="Contribution activity, last 30 days" />
 </p>
 
 <p align="center">
