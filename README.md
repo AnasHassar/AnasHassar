@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <img src="assets/contrib.svg" width="100%" alt="Contribution calendar, last year" />
+</p>
+
+<p align="center">
   <img src="assets/panes.svg" width="100%" alt="tmux panes: stack and focus" />
 </p>
 
